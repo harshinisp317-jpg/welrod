@@ -1,20 +1,29 @@
-WELROD STATIC SHOE WEBSITE
+WELROD STATIC HTML WEBSITE
 
-Pages:
+PAGES
 - index.html: Home
-- shop.html: Product collection with simple filters
-- product.html: Product detail page (choose a size and add to bag)
-- cart.html: Shopping bag
-- about.html: Brand story
-- contact.html: Contact form (opens the visitor's email app)
+- shop.html: Shop / product collection
+- product-classic-runner.html
+- product-performance.html
+- product-flex.html
+- product-street.html
+- about.html
+- contact.html
+- cart.html
 
-How to use:
+FILES
+- styles.css: website styling
+- script.js: product rendering, filters, cart and interactions
+- assets/: WELROD logo and product/hero images
+
+HOW TO RUN
 1. Extract the ZIP file.
-2. Keep the assets folder alongside the HTML, CSS and JS files.
-3. Open index.html in a browser, or upload the whole folder to any static hosting service.
+2. Open the welrod_store folder.
+3. Double-click index.html to view the website in a browser.
 
-No database or backend is used. The shopping bag is stored in the visitor's browser using localStorage.
-The checkout is a demo only and does not process payments. The contact form uses mailto and does not store messages.
+SEO
+Each HTML page has a unique title, meta description, canonical URL, robots directive, Open Graph tags and X/Twitter card tags.
+IMPORTANT: Replace https://www.yourdomain.com in every HTML page with your actual live domain before publishing. The social image URLs also use this domain.
 
-Product names, prices, descriptions, and contact email are sample content. Edit script.js and the HTML files to customize them.
-The provided logo image is in assets/welrod-logo.jpg.
+LIMITATIONS
+This is a static HTML/CSS/JavaScript demo. Cart data is stored in the browser. No server-side database, payment gateway, order processing or working email submission is included.
